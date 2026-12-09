@@ -1,3 +1,7 @@
+## <small>3.6.1 (2026-12-09)</small>
+
+* fix(deps): update module k8s.io/api to v0.37.4 (#349) ([fa0b695](https://github.com/ibm-hyper-protect/contract-go/commit/fa0b695)), closes [#349](https://github.com/ibm-hyper-protect/contract-go/issues/349)
+
 ## 3.6.0 (2026-12-03)
 
 * feat: update Go version to 1.27.4 (#348) ([ac588cb](https://github.com/ibm-hyper-protect/contract-go/commit/ac588cb)), closes [#348](https://github.com/ibm-hyper-protect/contract-go/issues/348)
