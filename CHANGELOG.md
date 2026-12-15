@@ -1,3 +1,7 @@
+## 3.8.0 (2026-12-15)
+
+* feat: Add CCRV 1.1.3.3 encryption cert (#352) ([236f7b7](https://github.com/ibm-hyper-protect/contract-go/commit/236f7b7)), closes [#352](https://github.com/ibm-hyper-protect/contract-go/issues/352)
+
 ## 3.7.0 (2026-12-15)
 
 * feat: Add Rev31 encryption certificate (#351) ([9623dc3](https://github.com/ibm-hyper-protect/contract-go/commit/9623dc3)), closes [#351](https://github.com/ibm-hyper-protect/contract-go/issues/351)
