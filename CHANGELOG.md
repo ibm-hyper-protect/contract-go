@@ -1,3 +1,8 @@
+## 3.7.0 (2026-12-15)
+
+* feat: Add Rev31 encryption certificate (#351) ([9623dc3](https://github.com/ibm-hyper-protect/contract-go/commit/9623dc3)), closes [#351](https://github.com/ibm-hyper-protect/contract-go/issues/351)
+* chore(deps): update docker.io/library/hello-world docker digest to 8c1bdbe (#350) ([81587dc](https://github.com/ibm-hyper-protect/contract-go/commit/81587dc)), closes [#350](https://github.com/ibm-hyper-protect/contract-go/issues/350)
+
 ## <small>3.6.1 (2026-12-09)</small>
 
 * fix(deps): update module k8s.io/api to v0.37.4 (#349) ([fa0b695](https://github.com/ibm-hyper-protect/contract-go/commit/fa0b695)), closes [#349](https://github.com/ibm-hyper-protect/contract-go/issues/349)
