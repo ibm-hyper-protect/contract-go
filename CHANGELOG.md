@@ -1,3 +1,7 @@
+## <small>3.9.1 (2026-12-17)</small>
+
+* fix(deps): update module k8s.io/api to v0.38.0 (#354) ([c8cd9cb](https://github.com/ibm-hyper-protect/contract-go/commit/c8cd9cb)), closes [#354](https://github.com/ibm-hyper-protect/contract-go/issues/354)
+
 ## 3.9.0 (2026-12-15)
 
 * feat: Add CCRT 2.2.4.4 encryption cert (#353) ([9d51d10](https://github.com/ibm-hyper-protect/contract-go/commit/9d51d10)), closes [#353](https://github.com/ibm-hyper-protect/contract-go/issues/353)
