@@ -1,3 +1,7 @@
+## 3.10.0 (2026-12-22)
+
+* feat: Added encryption 1.2.3 cert (#355) ([2ed32e0](https://github.com/ibm-hyper-protect/contract-go/commit/2ed32e0)), closes [#355](https://github.com/ibm-hyper-protect/contract-go/issues/355)
+
 ## <small>3.9.1 (2026-12-17)</small>
 
 * fix(deps): update module k8s.io/api to v0.38.0 (#354) ([c8cd9cb](https://github.com/ibm-hyper-protect/contract-go/commit/c8cd9cb)), closes [#354](https://github.com/ibm-hyper-protect/contract-go/issues/354)
