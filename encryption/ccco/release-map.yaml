@@ -9,12 +9,12 @@
 # New fixpack: add it to the fixpacks of its parent mod.
 
 releases:
-  - mod: "1.2.0" # n-2 (placeholder certificate)
+  - mod: "1.2.1" # n-2
     fixpacks: []
-  - mod: "1.2.1" # n-1
-    fixpacks: []
-  - mod: "1.2.2" # n
+  - mod: "1.2.2" # n-1
     fixpacks:
       - "1.2.2.1"
       - "1.2.2.2"
       - "1.2.2.3"
+  - mod: "1.2.3" # n
+    fixpacks: []
